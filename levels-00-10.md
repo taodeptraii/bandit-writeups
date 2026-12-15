@@ -20,18 +20,18 @@
 
 ## Level 3 → 4
 - Mục tiêu: Tìm mật khẩu trong file ẩn trong thư mục 'inhere'
-- Lệnh đã dùng: `ls`, `cd`, `cat`
+- Lệnh đã dùng: `ls`, `cd`, `cat`.
 - Cách làm: Dùng ls xem file/thư mục đang có, tồn tại thư mục tên 'inhere', dùng cd để đi vào thư mục rồi lại dùng ls check thông tin, xuất hiện file tên '...Hiding-From-You', dùng cat để đọc.
 - Học được: Cách đi vào thư mục cần vào.
 
 ## Level 4 → 5
 - Mục tiêu: Tìm mật khẩu trong thư mục chỉ đọc trong thư mục 'inhere'.
-- Lệnh đã dùng: `ls`, `cd`, `cat`
+- Lệnh đã dùng: `ls`, `cd`, `cat`, `find`.
 - Cách làm: Phần đầu như level trên, sau đó dùng `find ./*` để xem loại của từng file rồi đọc file có đáp án.
 - Học được: Cách xem loại của từng file.
 
 ## Level 5 → 6
 - Mục tiêu: Tìm mật khẩu trong tệp ở thư mục 'inhere' và có đủ 3 điều kiện: human-readable, 1033 bytes, không thể thực thi.
-- Lệnh đã dùng: `ls`, `cd`, `cat`
+- Lệnh đã dùng: `ls`, `cd`, `cat`, `find`.
 - Cách làm: Tương tự như trên để xem những file có trong tệp, sau đó dùng lệnh find kèm cùng các điều kiện của file cần tìm rồi dùng cat để xem mật khẩu.
 - Học được: Cách dùng tìm file dựa vào điều kiện đã biết.
