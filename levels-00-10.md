@@ -13,21 +13,21 @@
 - Học được: Tên file bắt đầu bằng - thì shell hiểu nhầm là tùy chọn của lệnh (hoặc đầu vào chuẩn), nên phải thêm ./ phía trước để chỉ rõ đó là đường dẫn tới file.
 
 ## Level 2 → 3
-- Mục tiêu: Tìm mật khẩu trong file có tên '--spaces in this filename--'.
-- Lệnh đã dùng: `ls`, `cat`.
-- Cách làm: Cách làm tương tự level 1 → 2 nhưng cho cả cụm sau vào dấu "".
-- Học được: Đối với tên file dài nên cho vào dấu "" để đỡ bị lẫn.
+- Mục tiêu: Đọc file có tên chứa dấu cách
+- Lệnh đã dùng: `ls`, `cat`
+- Cách làm: Đặt cả tên file trong dấu `""` khi dùng `cat`
+- Học được: Dấu cách làm shell tách tên thành nhiều phần, nên phải bọc trong `""` hoặc thêm `\` trước dấu cách
 
 ## Level 3 → 4
-- Mục tiêu: Tìm mật khẩu trong file ẩn trong thư mục 'inhere'
-- Lệnh đã dùng: `ls`, `cd`, `cat`.
-- Cách làm: Dùng ls xem file/thư mục đang có, tồn tại thư mục tên 'inhere', dùng cd để đi vào thư mục rồi lại dùng ls check thông tin, xuất hiện file tên '...Hiding-From-You', dùng cat để đọc.
-- Học được: Cách đi vào thư mục cần vào.
+- Mục tiêu: Tìm password trong file ẩn nằm trong thư mục `inhere`
+- Lệnh đã dùng: `ls -a`, `cd`, `cat`
+- Cách làm: `cd inhere`, rồi `ls -a` mới thấy file ẩn `...Hiding-From-You`, sau đó `cat` để đọc
+- Học được: File có tên bắt đầu bằng dấu `.` là file ẩn, `ls` thường không hiện, phải thêm `-a`
 
 ## Level 4 → 5
-- Mục tiêu: Tìm mật khẩu trong thư mục chỉ đọc trong thư mục 'inhere'.
+- Mục tiêu: Tìm mật khẩu trong thư mục human-readable trong thư mục 'inhere'.
 - Lệnh đã dùng: `ls`, `cd`, `cat`, `find`.
-- Cách làm: Phần đầu như level trên, sau đó dùng `find ./*` để xem loại của từng file rồi đọc file có đáp án.
+- Cách làm: Phần đầu như level trên, sau đó dùng `file ./*` để xem loại của từng file rồi đọc file có đáp án.
 - Học được: Cách xem loại của từng file.
 
 ## Level 5 → 6
