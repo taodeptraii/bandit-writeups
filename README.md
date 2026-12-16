@@ -3,7 +3,7 @@
 Ghi lại cách mình giải từng level của Bandit: dùng lệnh gì, vì sao chạy.
 Không đăng password hay flag, chỉ ghi phương pháp.
 
-📈 Đang ở level: 10
+📈 Đang ở level: 11
 
 ## Danh sách
-- [Level 0 → 10](levels-00-10.md)
+- [Level 0 → 11](levels-00-11.md)
