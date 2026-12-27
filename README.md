@@ -1,9 +1,9 @@
 # OverTheWire Bandit Writeups
 
-Ghi lại cách mình giải từng level của Bandit: dùng lệnh gì, vì sao chạy.
-Không đăng password hay flag, chỉ ghi phương pháp.
+Documenting how I solved each level of Bandit: what commands I used and why they work.
+No passwords or flags posted, only the methodology.
 
-📈 Đang ở level: 11
+📈 Current level: 11
 
-## Danh sách
+## List
 - [Level 0 → 11](levels-00-11.md)
